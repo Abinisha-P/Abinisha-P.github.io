@@ -1159,47 +1159,45 @@ button {
 }
 
 /* ===== Hexagon photo (rounded corners via #hexclip in index.html) ===== */
-.hexwrap {
-  width: 150px;
-  height: 172px;
-  margin: auto;
-  filter: drop-shadow(0 0 20px rgba(61, 220, 151, .45))
+.hexwrap{
+   width:150px;
+   height:172px;
+   margin:auto;
+   filter:drop-shadow(0 0 20px rgba(61,220,151,.45))
 }
 
-.hex,
-.photo {
-  width: 100%;
-  height: 100%;
-  clip-path: url(#hexclip)
+.hex,.photo{
+   width:100%;
+   height:100%;
+   clip-path:url(#hexclip);
 }
 
-.hex {
-  background: var(--primary);
-  padding: 3px
+.hex{
+   background:var(--primary);
+   padding:3px;
 }
 
-.photo {
-  position: relative;
-  overflow: hidden;
-  background: #0f1512
+.photo{
+   position:relative;
+   overflow:hidden;
+   background:#0f1512;
 }
 
-.photo img {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  z-index: 1
+.photo img{
+   position:absolute;
+   inset:0;width:100%;
+   height:100%;
+   object-fit:cover;
+   z-index:1;
 }
 
-.initials {
-  position: absolute;
-  inset: 0;
-  display: grid;
-  place-items: center;
-  font: 700 38px var(--heading);
-  color: var(--primary)
+.initials{
+   position:absolute;
+   inset:0;
+   display:grid;
+   place-items:center;
+   font:700 38px var(--heading);
+   color:var(--primary);
 }
 
 /* ===== Header, nav hover, scroll progress ===== */
